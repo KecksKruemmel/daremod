@@ -1,12 +1,10 @@
 <p align="center">
-  <img src="docs/banner.webp" width="100%" alt="Dare Mod in liquid purple and orange chrome">
+  <img src="docs/brand/banner.webp" width="100%" alt="Dare Mod in liquid purple and orange chrome">
 </p>
 
-<h1 align="center">Dare Mod</h1>
 
 <p align="center">
-  <b>Random dares. Real loot. Brutal punishments.</b><br>
-  Finish the dare and get rewards. Fail it and the whole server watches you suffer.
+  Gives everyone on your server random dares. Finish one for loot and XP, fail it and you get punished.
 </p>
 
 <p align="center">
@@ -24,30 +22,21 @@
 
 ---
 
-## ✨ What is this?
+## What it does
 
 Every minute or two, everybody on the server gets a random dare with a time limit and a boss bar.
-Finish it in time and you win loot and XP. Fail it and you get insulted in chat, gain a **Shame Level**
-and receive a punishment. Fail again and you get two. Then three. Then four.
+Finish it in time and you win loot and XP. Fail it and you get insulted in chat, gain a Shame Level
+and receive a punishment. Every further fail in a row adds one more, up to four.
 
 It runs on the server only. Players join with a plain vanilla client and install nothing.
-By default everybody gets the **same dare at the same time**, and the first one to finish gets a bonus.
-That makes it perfect for videos, duels and streams.
+By default everybody gets the same dare at the same time, and the first one to finish gets a bonus.
 
-## 🔄 How a round works
+## How a round works
 
-```mermaid
-flowchart LR
-    A["Countdown boss bar"] --> B["Dare starts"]
-    B --> C{"Finished in time?"}
-    C -- yes --> D["Loot, XP and streak"]
-    C -- no --> E["Insult in chat and Shame Level"]
-    E --> F["1 to 4 punishments"]
-    D --> A
-    F --> A
-```
+A boss bar counts down to the next dare. When it starts, you get a title, a sound and a second boss bar with the time left.
+If you finish in time, you get your reward and your streak goes up. If not, your Shame Level goes up and the punishments follow a few seconds apart. Then the countdown starts again.
 
-## 🎯 Dares
+## Dares
 
 | Dare | Details | Time limit | Tier |
 | --- | --- | --- | --- |
@@ -67,7 +56,7 @@ flowchart LR
 | Craft | Craft a crafting table, pickaxe, sticks, torches or a chest | 90 s | 3 |
 | Kill | Kill 1 to 3 mobs (animals count, you monster) | 60 s plus 30 s per mob | 3 |
 
-## 🏆 Rewards
+## Rewards
 
 The tier of the dare decides how many items you get and how many XP levels.
 
@@ -84,7 +73,7 @@ Bonuses on top:
 * **First place** (needs 2 or more players): 3 emeralds and 1 extra level
 * **Tier 2 and 3:** a small chance for a **Get Out Of Shame Free** card that cancels your next punishment
 
-## 💀 Punishments
+## Punishments
 
 Every fail in a row (your Shame Level) adds one more punishment, up to `max_penalties`.
 
@@ -123,7 +112,7 @@ A completed dare resets the streak. A punishment is picked at random from the on
 
 All effects are temporary and are cleaned up when the player disconnects.
 
-## 💬 Commands
+## Commands
 
 | Command | Who | What it does |
 | --- | --- | --- |
@@ -142,7 +131,7 @@ Dare types for `give`: `jump` `squat` `spin` `freeze` `chat` `walk` `standon` `w
 
 Punishment ids for `punish`: `tiny` `giant` `chickens` `pigtaxi` `butterfingers` `shuffle` `noodle` `sonic` `moonboots` `disco` `hunger` `lights` `balloon` `lag` `neighborhood` `creeper` `haunted` `tax` `pumpkin` `apology` `collectors`
 
-## ⚙️ Config
+## Config
 
 The file `config/daremod.properties` is created on the first start.
 
@@ -159,7 +148,7 @@ The file `config/daremod.properties` is created on the first start.
 
 Stats are saved in `config/daremod_stats.properties`.
 
-## 📦 Installation
+## Installation
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api) for Minecraft 1.21.11.
 2. Put `daremod-1.0.0.jar` into the `mods` folder of the **server**.
@@ -167,7 +156,7 @@ Stats are saved in `config/daremod_stats.properties`.
 
 In singleplayer, put the jar into your own `mods` folder, because the game runs a built in server.
 
-## 🔧 Build from source
+## Build from source
 
 ```bash
 git clone https://github.com/KecksKruemmel/daremod.git
@@ -177,6 +166,6 @@ cd daremod
 
 You need Java 21. The finished jar is in `build/libs`.
 
-## 📄 License
+## License
 
 MIT. See [LICENSE](LICENSE). Made by Kecks_Krümmel.
