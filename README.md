@@ -10,15 +10,16 @@
 </p>
 
 <p align="center">
-  <img alt="Minecraft" src="https://img.shields.io/badge/Minecraft-1.21.11-62b47a?style=for-the-badge">
-  <img alt="Loader" src="https://img.shields.io/badge/Loader-Fabric-dbd0b4?style=for-the-badge">
-  <img alt="Side" src="https://img.shields.io/badge/Side-Server-orange?style=for-the-badge">
-  <img alt="Java" src="https://img.shields.io/badge/Java-21-red?style=for-the-badge">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge">
+  <img alt="Minecraft" src="https://img.shields.io/badge/Minecraft-1.21.11-a04bff?style=flat-square&labelColor=0c0b10&logoColor=white">
+  <img alt="Loader" src="https://img.shields.io/badge/Loader-Fabric-a04bff?style=flat-square&labelColor=0c0b10&logoColor=white">
+  <img alt="Side" src="https://img.shields.io/badge/Side-Server-a04bff?style=flat-square&labelColor=0c0b10&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-21-a04bff?style=flat-square&labelColor=0c0b10&logoColor=white">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-a04bff?style=flat-square&labelColor=0c0b10&logoColor=white">
 </p>
 
 <p align="center">
-  <a href="https://github.com/KecksKruemmel/daremod/releases/latest"><b>Download the latest release</b></a>
+  <a href="https://github.com/KecksKruemmel/daremod/releases/latest"><img src="docs/brand/dl_purple.webp" height="46" alt="Download"></a>
+  <a href="https://discord.gg/bPB3p9ranD"><img src="docs/brand/discord.webp" height="46" alt="Discord"></a>
 </p>
 
 ---
