@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.png" width="160" alt="Dare Mod icon">
+  <img src="docs/banner.webp" width="100%" alt="Dare Mod in liquid purple and orange chrome">
 </p>
 
 <h1 align="center">Dare Mod</h1>
@@ -15,6 +15,10 @@
   <img alt="Side" src="https://img.shields.io/badge/Side-Server-orange?style=for-the-badge">
   <img alt="Java" src="https://img.shields.io/badge/Java-21-red?style=for-the-badge">
   <img alt="License" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://github.com/KecksKruemmel/daremod/releases/latest"><b>Download the latest release</b></a>
 </p>
 
 ---
